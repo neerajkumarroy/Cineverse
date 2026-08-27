@@ -1,0 +1,1122 @@
+/* =====================================================
+   CINEVERSE — ORIGINALS
+   Simple • Modern • Premium • Responsive
+===================================================== */
+
+.originals {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 110px 6% 80px;
+  overflow: hidden;
+  background: #050505;
+  color: #fff;
+}
+
+/* =====================================================
+   BACKGROUND
+===================================================== */
+
+.originals-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.originals-bg-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  top: 5%;
+  right: -180px;
+
+  border-radius: 50%;
+  background: rgba(229, 9, 20, 0.055);
+
+  filter: blur(120px);
+}
+
+.originals-noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.018;
+
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.originals-header {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 50px;
+  margin-bottom: 42px;
+}
+
+/* =====================================================
+   EYEBROW
+===================================================== */
+
+.originals-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.originals-eyebrow span {
+  width: 26px;
+  height: 1px;
+
+  background: #e50914;
+}
+
+.originals-eyebrow p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.42);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+}
+
+/* =====================================================
+   MAIN HEADING
+===================================================== */
+
+.originals-heading h2 {
+  margin: 0;
+
+  max-width: 700px;
+
+  font-family: var(--font-display), sans-serif;
+
+  /*
+    Reduced from huge typography.
+    This keeps the section premium without
+    dominating the entire screen.
+  */
+
+  font-size: clamp(46px, 5vw, 76px);
+
+  line-height: 0.92;
+
+  font-weight: 500;
+
+  letter-spacing: -0.045em;
+
+  text-transform: uppercase;
+}
+
+.originals-heading h2 span {
+  display: inline-block;
+
+  margin-left: 14px;
+
+  color: rgba(255, 255, 255, 0.28);
+}
+
+.originals-heading h2 strong {
+  display: block;
+
+  color: #fff;
+
+  font-weight: 500;
+}
+
+/* =====================================================
+   HEADER DESCRIPTION
+===================================================== */
+
+.originals-intro {
+  width: 270px;
+
+  padding-bottom: 3px;
+}
+
+.originals-intro p {
+  margin: 0 0 15px;
+
+  color: rgba(255, 255, 255, 0.42);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+.originals-intro > span {
+  color: rgba(255, 255, 255, 0.22);
+
+  font-size: 10px;
+
+  letter-spacing: 0.15em;
+}
+
+/* =====================================================
+   FEATURED MOVIE
+===================================================== */
+
+.originals-featured {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  height: 500px;
+
+  display: flex;
+  align-items: flex-end;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, 0.09);
+
+  border-radius: 6px;
+
+  background: #090909;
+}
+
+/* =====================================================
+   FEATURE IMAGE
+===================================================== */
+
+.originals-featured-image {
+  position: absolute;
+  inset: 0;
+
+  overflow: hidden;
+}
+
+.originals-featured-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  opacity: 0.7;
+
+  transform: scale(1.01);
+
+  transition: transform 0.8s ease;
+}
+
+.originals-featured:hover .originals-featured-image img {
+  transform: scale(1.04);
+}
+
+/* =====================================================
+   IMAGE OVERLAY
+===================================================== */
+
+.originals-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.92) 0%,
+      rgba(0, 0, 0, 0.7) 35%,
+      rgba(0, 0, 0, 0.2) 75%,
+      rgba(0, 0, 0, 0.45) 100%
+    ),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, transparent 65%);
+}
+
+/* =====================================================
+   FEATURE CONTENT
+===================================================== */
+
+.originals-featured-content {
+  position: relative;
+  z-index: 3;
+
+  width: min(560px, 60%);
+
+  padding: 42px;
+}
+
+/* =====================================================
+   FEATURE LABEL
+===================================================== */
+
+.featured-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 14px;
+
+  color: rgba(255, 255, 255, 0.48);
+
+  font-size: 8px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.2em;
+}
+
+.featured-label span {
+  width: 20px;
+  height: 1px;
+
+  background: #e50914;
+}
+
+/* =====================================================
+   FEATURE MOVIE TITLE
+===================================================== */
+
+.originals-featured-content h3 {
+  margin: 0;
+
+  max-width: 500px;
+
+  font-family: var(--font-display), sans-serif;
+
+  /*
+    Main correction:
+    Movie title no longer becomes extremely huge.
+  */
+
+  font-size: clamp(38px, 4.5vw, 64px);
+
+  line-height: 0.94;
+
+  font-weight: 500;
+
+  letter-spacing: -0.04em;
+
+  text-transform: uppercase;
+}
+
+/* =====================================================
+   META
+===================================================== */
+
+.featured-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  margin-top: 17px;
+
+  color: rgba(255, 255, 255, 0.45);
+
+  font-size: 10px;
+}
+
+.featured-meta i {
+  width: 3px;
+  height: 3px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.featured-rating {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.originals-featured-content > p {
+  max-width: 450px;
+
+  margin: 17px 0 0;
+
+  color: rgba(255, 255, 255, 0.46);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.featured-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 23px;
+}
+
+/* =====================================================
+   EXPLORE BUTTON
+===================================================== */
+
+.originals-watch-button {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 6px 7px 6px 16px;
+
+  border-radius: 4px;
+
+  background: #e50914;
+
+  color: #fff;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.originals-watch-button:hover {
+  transform: translateY(-2px);
+
+  background: #f20b17;
+}
+
+.originals-watch-button span:last-child {
+  width: 26px;
+  height: 26px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* =====================================================
+   PREVIEW BUTTON
+===================================================== */
+
+.originals-play-button {
+  min-height: 38px;
+
+  padding: 0 15px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  border: 1px solid rgba(255, 255, 255, 0.16);
+
+  border-radius: 4px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: #fff;
+
+  font-size: 9px;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(10px);
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.originals-play-button:hover {
+  background: rgba(255, 255, 255, 0.09);
+
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.originals-play-button span {
+  font-size: 8px;
+}
+
+/* =====================================================
+   NUMBER
+===================================================== */
+
+.featured-number {
+  position: absolute;
+
+  z-index: 4;
+
+  right: 25px;
+  bottom: 20px;
+
+  color: rgba(255, 255, 255, 0.18);
+
+  font-family: var(--font-display), sans-serif;
+
+  font-size: 54px;
+
+  line-height: 1;
+}
+
+/* =====================================================
+   HORIZONTAL CARDS
+===================================================== */
+
+.originals-scroll-wrapper {
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+
+  margin-top: 28px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: none;
+
+  cursor: grab;
+}
+
+.originals-scroll-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.originals-scroll {
+  display: flex;
+
+  gap: 14px;
+
+  width: max-content;
+}
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.original-card {
+  width: 210px;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+}
+
+/* =====================================================
+   CARD IMAGE
+===================================================== */
+
+.original-card-image {
+  position: relative;
+
+  width: 100%;
+  height: 285px;
+
+  overflow: hidden;
+
+  border-radius: 4px;
+
+  background: #101010;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.original-card-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.55s ease;
+}
+
+.original-card:hover .original-card-image img {
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   CARD OVERLAY
+===================================================== */
+
+.original-card-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), transparent 60%);
+}
+
+/* =====================================================
+   CARD NUMBER
+===================================================== */
+
+.original-card-number {
+  position: absolute;
+
+  top: 12px;
+  left: 12px;
+
+  color: rgba(255, 255, 255, 0.65);
+
+  font-size: 9px;
+
+  letter-spacing: 0.1em;
+}
+
+/* =====================================================
+   CARD PLAY
+===================================================== */
+
+.original-card-play {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+
+  border-radius: 50%;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  font-size: 9px;
+
+  opacity: 0;
+
+  transform: translate(-50%, -50%) scale(0.7);
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+
+  backdrop-filter: blur(8px);
+}
+
+.original-card:hover .original-card-play {
+  opacity: 1;
+
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* =====================================================
+   CARD INFO
+===================================================== */
+
+.original-card-info {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 8px;
+
+  padding-top: 11px;
+}
+
+.original-card-info h4 {
+  max-width: 145px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  color: rgba(255, 255, 255, 0.88);
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+.original-card-info p {
+  margin: 5px 0 0;
+
+  color: rgba(255, 255, 255, 0.3);
+
+  font-size: 8px;
+}
+
+.card-rating {
+  color: rgba(255, 255, 255, 0.48);
+
+  font-size: 9px;
+
+  white-space: nowrap;
+}
+
+/* =====================================================
+   BOTTOM
+===================================================== */
+
+.originals-bottom {
+  position: relative;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+.originals-progress {
+  width: 70px;
+  height: 1px;
+
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.originals-progress span {
+  display: block;
+
+  width: 35%;
+  height: 100%;
+
+  background: #e50914;
+
+  animation: originalsProgress 2.5s ease-in-out infinite;
+}
+
+.originals-bottom p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.25);
+
+  font-size: 7px;
+
+  letter-spacing: 0.2em;
+}
+
+@keyframes originalsProgress {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  50% {
+    transform: translateX(180%);
+  }
+
+  100% {
+    transform: translateX(180%);
+  }
+}
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.originals-loading {
+  min-height: 70vh;
+
+  display: grid;
+  place-items: center;
+}
+
+.originals-loader {
+  text-align: center;
+}
+
+.originals-loader span {
+  display: block;
+
+  width: 30px;
+  height: 30px;
+
+  margin: 0 auto 15px;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  border-top-color: #e50914;
+
+  border-radius: 50%;
+
+  animation: originalsSpin 0.8s linear infinite;
+}
+
+.originals-loader p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 8px;
+
+  letter-spacing: 0.22em;
+}
+
+@keyframes originalsSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+  .originals {
+    padding: 90px 5% 70px;
+  }
+
+  .originals-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    margin-bottom: 32px;
+  }
+
+  .originals-intro {
+    width: 100%;
+
+    max-width: 420px;
+  }
+
+  .originals-featured {
+    height: 460px;
+  }
+
+  .originals-featured-content {
+    width: 70%;
+
+    padding: 35px;
+  }
+
+  .originals-heading h2 {
+    font-size: clamp(42px, 7vw, 65px);
+  }
+
+  .originals-featured-content h3 {
+    font-size: clamp(34px, 5vw, 54px);
+  }
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+  .originals {
+    padding: 75px 16px 55px;
+  }
+
+  /* Header */
+
+  .originals-header {
+    gap: 18px;
+
+    margin-bottom: 25px;
+  }
+
+  .originals-eyebrow {
+    margin-bottom: 13px;
+  }
+
+  .originals-eyebrow p {
+    font-size: 8px;
+    letter-spacing: 0.16em;
+  }
+
+  /*
+    Mobile heading:
+    much smaller and cleaner
+  */
+
+  .originals-heading h2 {
+    font-size: clamp(34px, 10.5vw, 48px);
+
+    line-height: 0.95;
+
+    letter-spacing: -0.035em;
+  }
+
+  .originals-heading h2 span {
+    margin-left: 7px;
+  }
+
+  .originals-intro {
+    max-width: 330px;
+  }
+
+  .originals-intro p {
+    margin-bottom: 10px;
+
+    font-size: 11px;
+
+    line-height: 1.6;
+  }
+
+  .originals-intro > span {
+    font-size: 8px;
+  }
+
+  /* Featured */
+
+  .originals-featured {
+    height: 480px;
+
+    border-radius: 5px;
+  }
+
+  .originals-featured-image img {
+    object-position: center top;
+  }
+
+  .originals-image-overlay {
+    background: linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.96) 0%,
+      rgba(0, 0, 0, 0.72) 45%,
+      rgba(0, 0, 0, 0.18) 100%
+    );
+  }
+
+  .originals-featured-content {
+    width: 100%;
+
+    padding: 22px;
+
+    align-self: flex-end;
+  }
+
+  .featured-label {
+    margin-bottom: 10px;
+
+    font-size: 7px;
+  }
+
+  /*
+    Featured title controlled
+  */
+
+  .originals-featured-content h3 {
+    font-size: clamp(30px, 9vw, 42px);
+
+    line-height: 0.95;
+
+    letter-spacing: -0.035em;
+  }
+
+  .featured-meta {
+    gap: 7px;
+
+    margin-top: 12px;
+
+    font-size: 9px;
+  }
+
+  .originals-featured-content > p {
+    display: -webkit-box;
+
+    max-width: 100%;
+
+    margin-top: 12px;
+
+    overflow: hidden;
+
+    font-size: 10px;
+
+    line-height: 1.55;
+
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  /* Buttons */
+
+  .featured-actions {
+    gap: 8px;
+
+    margin-top: 17px;
+  }
+
+  .originals-watch-button {
+    padding: 5px 6px 5px 13px;
+
+    font-size: 9px;
+  }
+
+  .originals-watch-button span:last-child {
+    width: 23px;
+    height: 23px;
+  }
+
+  .originals-play-button {
+    min-height: 34px;
+
+    padding: 0 12px;
+
+    font-size: 8px;
+  }
+
+  /* Number */
+
+  .featured-number {
+    top: 15px;
+
+    right: 15px;
+
+    bottom: auto;
+
+    font-size: 38px;
+  }
+
+  /* Cards */
+
+  .originals-scroll-wrapper {
+    margin-top: 22px;
+
+    margin-right: -16px;
+
+    padding-right: 16px;
+  }
+
+  .originals-scroll {
+    gap: 11px;
+  }
+
+  .original-card {
+    width: 145px;
+  }
+
+  .original-card-image {
+    height: 215px;
+
+    border-radius: 4px;
+  }
+
+  .original-card-number {
+    top: 9px;
+    left: 9px;
+
+    font-size: 8px;
+  }
+
+  .original-card-play {
+    width: 34px;
+    height: 34px;
+
+    opacity: 1;
+
+    transform: translate(-50%, -50%) scale(0.85);
+
+    font-size: 8px;
+  }
+
+  .original-card-info {
+    padding-top: 8px;
+
+    gap: 5px;
+  }
+
+  .original-card-info h4 {
+    max-width: 100px;
+
+    font-size: 10px;
+  }
+
+  .original-card-info p {
+    margin-top: 4px;
+
+    font-size: 7px;
+  }
+
+  .card-rating {
+    font-size: 8px;
+  }
+
+  /* Bottom */
+
+  .originals-bottom {
+    margin-top: 20px;
+  }
+
+  .originals-progress {
+    width: 55px;
+  }
+
+  .originals-bottom p {
+    font-size: 6px;
+
+    letter-spacing: 0.15em;
+  }
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+  .originals {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .originals-heading h2 {
+    font-size: 32px;
+  }
+
+  .originals-featured {
+    height: 450px;
+  }
+
+  .originals-featured-content {
+    padding: 18px;
+  }
+
+  .originals-featured-content h3 {
+    font-size: 29px;
+  }
+
+  .originals-featured-content > p {
+    font-size: 9px;
+
+    -webkit-line-clamp: 2;
+  }
+
+  .originals-watch-button {
+    font-size: 8px;
+  }
+
+  .originals-play-button {
+    font-size: 7px;
+  }
+
+  .original-card {
+    width: 135px;
+  }
+
+  .original-card-image {
+    height: 200px;
+  }
+}
